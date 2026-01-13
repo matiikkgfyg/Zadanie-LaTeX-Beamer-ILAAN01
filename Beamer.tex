@@ -1,0 +1,164 @@
+\documentclass{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{NvidiaGreen}{RGB}{118,185,0}
+\definecolor{DeepBlack}{RGB}{0,0,0}
+\definecolor{DarkGray}{RGB}{40,40,40}
+
+\usetheme{Madrid}
+\setbeamercolor{background canvas}{bg=DeepBlack}
+\setbeamercolor{normal text}{fg=white}
+\setbeamercolor{structure}{fg=NvidiaGreen}
+\setbeamercolor{local structure}{fg=NvidiaGreen}
+\setbeamercolor{palette primary}{bg=DarkGray, fg=white}
+\setbeamercolor{palette secondary}{bg=NvidiaGreen, fg=black}
+\setbeamercolor{palette tertiary}{bg=DeepBlack, fg=NvidiaGreen}
+\setbeamercolor{frametitle}{bg=DarkGray, fg=NvidiaGreen}
+\setbeamercolor{block title}{bg=NvidiaGreen, fg=black}
+\setbeamercolor{block body}{bg=DarkGray, fg=white}
+
+\hypersetup{colorlinks=true, linkcolor=NvidiaGreen, urlcolor=NvidiaGreen}
+
+\title{Historia firmy NVIDIA}
+\subtitle{Od akceleratorów 3D do lidera AI}
+\author{Mateusz Dziedzic}
+\date{\today}
+
+\begin{document}
+	
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	\begin{frame}{Zaliczenie zadania ILAAN01 LaTeX/Beamer}
+		\textbf{Link do repozytorium ze źródłami zadania:}
+		\vspace{0.5cm}
+		\centering
+		\url{https://github.com/matiikkgfyg/Zadanie-LaTeX-Beamer-ILAAN01.git}
+		\vspace{1cm}
+		\raggedright
+		\small
+		\textit{Repozytorium zawiera plik .tex i wykorzystane grafiki.}
+	\end{frame}
+	
+	\begin{frame}{Plan prezentacji}
+		\tableofcontents
+	\end{frame}
+	
+	\section{Początki}
+	\begin{frame}{Wizja i pierwsze kroki}
+		\begin{itemize}
+			\item \textbf{1993:} Założenie firmy w Santa Clara (Jensen Huang, Chris Malachowsky, Curtis Priem).
+			\item \textbf{Nazwa:} Pochodzi od łacińskiego \textit{invidia} (zazdrość) – stąd kultowe "zielone oko" w starszych logotypach.
+			\item \textbf{Pierwsza porażka:} Układ NV1 (używał kwadratowych tekstur zamiast trójkątów) prawie doprowadził firmę do bankructwa.
+		\end{itemize}
+	\end{frame}
+	
+	\section{Przełom GPU}
+	\begin{frame}{GeForce 256 – Pierwszy GPU}
+		\begin{columns}[c]
+			\begin{column}{0.6\textwidth}
+				Rok 1999 zmienił rynek gier na zawsze.
+				\begin{block}{Definicja GPU (Graphics Processing Unit)}
+					Jednoczipowy procesor ze zintegrowanym silnikiem transformacji, oświetlenia, ustawiania trójkątów i renderingu (T\&L).
+				\end{block}
+				\vspace{0.2cm}
+				Dzięki temu ruchowi Nvidia wyeliminowała konkurencję (m.in. 3dfx Voodoo).
+			\end{column}
+			
+			\begin{column}{0.35\textwidth}
+				\centering
+				\includegraphics[width=\textwidth, keepaspectratio]{karta.jpg}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	\section{Technologia CUDA}
+	\begin{frame}{CUDA: Obliczenia równoległe}
+		\textbf{Rok 2006:} Wprowadzenie architektury G80 (GeForce 8800).
+		\begin{itemize}
+			\item \textbf{CUDA (Compute Unified Device Architecture):} Pozwoliła programistom używać kart graficznych do obliczeń innych niż grafika.
+			\item Karty graficzne stały się potężnymi superkomputerami.
+			\item To była ryzykowna inwestycja, która przez lata obniżała zyski firmy, ale przygotowała grunt pod rewolucję AI.
+		\end{itemize}
+	\end{frame}
+	
+	\section{Dominacja w AI}
+	\begin{frame}{Era Sztucznej Inteligencji}
+		\begin{columns}[c]
+			\begin{column}{0.6\textwidth}
+				Dlaczego Nvidia wygrywa w AI?
+				\begin{enumerate}
+					\item Sieci neuronowe wymagają ogromnej liczby równoległych obliczeń macierzowych – GPU robi to lepiej niż CPU.
+					\item \textbf{AlexNet (2012):} Pierwszy wielki sukces Deep Learningu napędzany kartami GTX 580.
+					\item \textbf{ChatGPT i LLM:} Trenowane na tysiącach układów Nvidia A100 i H100.
+				\end{enumerate}
+			\end{column}
+			
+			\begin{column}{0.35\textwidth}
+				\centering
+				\includegraphics[width=\textwidth, keepaspectratio]{chip.jpg}
+			\end{column}
+		\end{columns}
+		
+		\vspace{0.3cm}
+		\textbf{Wartość giełdowa:} Nvidia dołączyła do elitarnego klubu spółek wartych biliony dolarów.
+	\end{frame}
+	
+	\section{Podsumowanie}
+	\begin{frame}{Podsumowanie}
+		\begin{block}{Pozycja rynkowa}
+			NVIDIA to dziś nie tylko producent sprzętu, ale najważniejsza firma technologiczna świata, stanowiąca fundament rewolucji AI.
+		\end{block}
+		\vspace{0.5cm}
+		\textbf{Spojrzenie w przyszłość:}
+		\begin{itemize}
+			\item \textbf{Omniverse:} Przemysłowe cyfrowe bliźniaki (Digital Twins) i Metaverse.
+			\item \textbf{Automotive:} Platforma NVIDIA DRIVE dla autonomicznych pojazdów.
+			\item \textbf{Healthcare:} Clara AI – superkomputery do odkrywania leków.
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}[allowframebreaks]{Bibliografia}
+		\footnotesize
+		\begin{thebibliography}{99}
+			\setbeamercolor{bibliography item}{fg=NvidiaGreen}
+			\setbeamercolor{bibliography entry author}{fg=white}
+			\setbeamercolor{bibliography entry title}{fg=white}
+			\setbeamercolor{bibliography entry location}{fg=gray}
+			
+			\bibitem{historia}
+			NVIDIA Corp., \textit{NVIDIA Corporate History \& Timeline}, \url{https://www.nvidia.com}.
+			\bibitem{gpu_press}
+			NVIDIA Press Release, \textit{NVIDIA Launches the World's First GPU}, 1999.
+			\bibitem{tesla_arch}
+			E. Lindholm et al., \textit{NVIDIA Tesla Architecture}, IEEE Micro, 2008.
+			\bibitem{cuda_guide}
+			NVIDIA Corp., \textit{CUDA C++ Programming Guide}, v12.3, 2024.
+			\bibitem{alexnet}
+			A. Krizhevsky, \textit{ImageNet Classification with Deep CNN}, NIPS, 2012.
+			\bibitem{ai_bloomberg}
+			I. King, \textit{How Nvidia Became the AI Superpower}, Bloomberg, 2024.
+			\bibitem{omniverse}
+			R. Sharma, \textit{The Metaverse and Digital Twins}, NVIDIA Blog, 2022.
+			
+			\bibitem{img_geforce}
+			\textbf{Ilustracja 1 (GeForce 256):} \textit{NVIDIA GeForce 256 Product Photo}, NVIDIA Museum / Press Assets, 1999.
+			
+			\bibitem{img_chip}
+			\textbf{Ilustracja 2 (AI Chip):} \textit{NVIDIA H100 Tensor Core GPU}, NVIDIA Official Website Media Gallery, 2023.
+		\end{thebibliography}
+	\end{frame}
+	
+	\begin{frame}
+		\centering
+		\Huge \textcolor{NvidiaGreen}{Dziękuję za uwagę!}
+	\end{frame}
+	
+\end{document}
